@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Actor Portfolio Generator</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- 🌌 Landing / Hero Section -->
+  <header class="hero">
+    <h1>Welcome to Actor Portfolio Generator</h1>
+    <p>Create your professional actor website in seconds</p>
+  </header>
+
+  <!-- 🏗️ Main Content -->
+  <main class="container">
+
+    <!-- 🖊️ Form Section -->
+    <section class="form-section">
+      <h2>Create Your Actor Portfolio</h2>
+
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" placeholder="Enter your name">
+
+      <label for="role">Role / Profession:</label>
+      <input type="text" id="role" placeholder="Actor / Performer">
+
+      <label for="bio">Short Bio:</label>
+      <textarea id="bio" placeholder="Write a short bio"></textarea>
+
+      <label for="image">Upload Profile Image:</label>
+      <input type="file" id="image" accept="image/*">
+
+      <label for="template">Choose Portfolio Style:</label>
+      <select id="template">
+        <option value="cinematic">Cinematic (Dark)</option>
+        <option value="luxury">Luxury (Gold)</option>
+        <option value="modern">Modern (Gradient)</option>
+      </select>
+
+      <button type="button" onclick="generate()">Preview Portfolio</button>
+      <button type="button" onclick="download()">Download HTML</button>
+    </section>
+
+    <!-- 👀 Live Preview Section -->
+    <section class="preview-section">
+      <h2>Live Preview</h2>
+      <iframe id="preview"></iframe>
+    </section>
+
+  </main>
+
+  <!-- ⚡ Footer -->
+  <footer>
+    <p>© 2026 Actor Portfolio Generator</p>
+  </footer>
+
+  <!-- 💻 Script -->
+  <script src="script.js"></script>
+</body>
+</html>
